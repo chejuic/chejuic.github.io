@@ -28,7 +28,7 @@ Source: (mostly from NTUH)\
 [肥胖100問](https://drive.google.com/file/d/1-V0cP9m_iNFaPX38Ex8q7K4YcG8xzrS8/)
 
 ## Laboratory
-[閱讀檢驗報告](https://health.ntuh.gov.tw/health/hrc_v3/DataFiles/kensa.htm)\
+[檢驗知識](https://health.ntuh.gov.tw/CP/63)\
 [腫瘤指數的迷思](https://epaper.ntuh.gov.tw/health/201110/pdf/%E8%85%AB%E7%98%A4%E6%8C%87%E6%95%B8%E7%9A%84%E8%BF%B7%E6%80%9D.pdf)
 
 ## Cardiovascular
@@ -50,7 +50,7 @@ Source: (mostly from NTUH)\
 
 ## Hyperlipidemia
 [高脂血症(圖文版)](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E9%AB%98%E8%84%82%E8%A1%80%E7%97%87.pdf)\
-[高脂血症的飲食調整](https://health.ntuh.gov.tw/health/forms/txt/03_%E9%AB%98%E8%84%82%E8%A1%80%E7%97%87%E7%9A%84%E9%A3%B2%E9%A3%9F%E8%AA%BF%E6%95%B4.html)\
+[低膽固醇飲食](https://www.ntuh.gov.tw/ckfinder_file/DD/files/%E9%A3%B2%E9%A3%9F%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5_%E4%BD%8E%E8%86%BD%E5%9B%BA%E9%86%87%E9%A3%B2%E9%A3%9F.pdf)\
 [血糖血脂記錄表](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E8%A1%80%E7%B3%96%E8%A1%80%E8%84%82%E8%A8%98%E9%8C%84%E8%A1%A8.pdf)\
 [飲食紀錄表](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E9%A3%B2%E9%A3%9F%E8%A8%98%E9%8C%84%E8%A1%A8.pdf)
 
@@ -112,8 +112,7 @@ Source: (mostly from NTUH)\
 ## Neuro
 [腦中風防治觀念](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E8%85%A6%E4%B8%AD%E9%A2%A8%E9%98%B2%E6%B2%BB%E8%A7%80%E5%BF%B5.pdf)\
 [腦中風防治觀念(圖文版)](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E8%85%A6%E4%B8%AD%E9%A2%A8%E9%98%B2%E6%B2%BB%E8%A7%80%E5%BF%B5.pdf)\
-[中風黃金時間](https://health.ntuh.gov.tw/health/forms/txt/16_%E4%B8%AD%E9%A2%A83%E5%B0%8F%E6%99%82.pdf)\
-[中風黃金時間(圖文版)](https://health.ntuh.gov.tw/health/forms/16_%E4%B8%AD%E9%A2%A83%E5%B0%8F%E6%99%82.pdf)\
+[與時間賽跑～腦中風之緊急處置](https://epaper.ntuh.gov.tw/health/201706/pdf/%E8%88%87%E6%99%82%E9%96%93%E8%B3%BD%E8%B7%91%E8%85%A6%E4%B8%AD%E9%A2%A8%E4%B9%8B%E7%B7%8A%E6%80%A5%E8%99%95%E7%BD%AE.pdf)\
 [偏頭痛管理](/med/偏頭痛管理.pdf)\
 [頭痛日誌](https://taiwanheadache.org.tw/headache-diary-and-assessment-scale/)\
 [纖維肌痛症簡介](https://www.ntuh.gov.tw/neur/Fpage.action?fid=4198)\
@@ -141,8 +140,8 @@ Source: (mostly from NTUH)\
 [骨鬆預防(圖文版)](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E5%A6%82%E4%BD%95%E9%A0%90%E9%98%B2%E9%AA%A8%E8%B3%AA%E7%96%8F%E9%AC%86%E7%97%87.pdf)\
 [認識關節炎](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E8%AA%8D%E8%AD%98%E9%97%9C%E7%AF%80%E7%82%8E.pdf)\
 [五十肩復健](/med/新竹醫院-新聞稿-五十肩.pdf)\
-[預防頸椎關節退化](https://health.ntuh.gov.tw/health/new/6329.html)\
-[下背痛保健](https://health.ntuh.gov.tw/health/new/6364.html)\
+[肩頸症候群(北市聯醫)](https://www.tmuh.org.tw/UploadFile/HE/S037.pdf)\
+[背痛與照護](https://epaper.ntuh.gov.tw/health/201908/PDF/%E8%83%8C%E7%97%9B%E8%88%87%E7%85%A7%E8%AD%B7.pdf)\
 [顳顎關節障礙](https://www.ntuh.gov.tw/ckfinder_file/ENT/files/%E9%A1%B3%E9%A1%8E%E9%97%9C%E7%AF%80%E7%82%8E.pdf)\
 [無症狀或輕微症狀之肌酸激酶（CK）升高](https://docs.google.com/document/d/1cERIoJvgMMVv_JkjPNxWgYs7xFdkhjffx15id67NOsI/)
 
@@ -168,7 +167,7 @@ Source: (mostly from NTUH)\
 [Palliative Prognostic Score (PaP)](https://www.mdapp.co/palliative-prognostic-score-pap-calculator-401/)
 
 ## Reference sites
-[NTUH Health Center](https://health.ntuh.gov.tw/health/hrc_v3/nForm4.aspx?apID=HrcForm1.htm)
+[NTUH Health Center](https://hmc.ntuh.gov.tw/)
 
 # **Tools**
 書籤小工具（bookmarklet）：用瀏覽器打開安裝頁，把按鈕拖到書籤列即可，不必安裝任何軟體。
