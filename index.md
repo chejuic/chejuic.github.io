@@ -38,7 +38,7 @@ Source: (mostly from NTUH)\
 [得舒飲食](https://health.ntuh.gov.tw/health/forms/txt/17_%E5%BE%97%E8%88%92%E9%A3%B2%E9%A3%9F.pdf)\
 [得舒飲食(圖文版](https://health.ntuh.gov.tw/health/forms/17_%E5%BE%97%E8%88%92%E9%A3%B2%E9%A3%9F.pdf)\
 [地中海飲食(印第1頁)](https://health99.hpa.gov.tw/storage/pdf/materials/12395.pdf)\
-[血壓紀錄表](https://health.ntuh.gov.tw/health/%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/%E8%A1%80%E5%A3%93%E8%A8%98%E9%8C%84%E8%A1%A8.pdf)\
+[血壓紀錄表](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E8%A1%80%E5%A3%93%E8%A8%98%E9%8C%84%E8%A1%A8.pdf)\
 [Heart Risk Calculator](http://www.cvriskcalculator.com/)\
 [Heart Risk Calculator(Rstudio版)](https://chejuic.shinyapps.io/ascvd_aha_2013/)\
 [冠心病須知(圖文版)](https://health.ntuh.gov.tw/health/forms/07_%E5%86%A0%E5%BF%83%E7%97%85%E9%A0%88%E7%9F%A5.pdf)\
@@ -51,7 +51,7 @@ Source: (mostly from NTUH)\
 ## Hyperlipidemia
 [高脂血症(圖文版)](https://health.ntuh.gov.tw/health/forms/03_%E9%AB%98%E8%84%82%E8%A1%80%E7%97%87.pdf)\
 [高脂血症的飲食調整](https://health.ntuh.gov.tw/health/forms/txt/03_%E9%AB%98%E8%84%82%E8%A1%80%E7%97%87%E7%9A%84%E9%A3%B2%E9%A3%9F%E8%AA%BF%E6%95%B4.html)\
-[血糖血脂記錄表](https://health.ntuh.gov.tw/health/%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/%E8%A1%80%E7%B3%96%E8%A1%80%E8%84%82%E8%A8%98%E9%8C%84%E8%A1%A8.pdf)\
+[血糖血脂記錄表](https://www.ntuh.gov.tw/ckfinder_file/health/files/%E8%A1%80%E7%B3%96%E8%A1%80%E8%84%82%E8%A8%98%E9%8C%84%E8%A1%A8.pdf)\
 [飲食紀錄表](https://health.ntuh.gov.tw/health/%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/%E9%A3%B2%E9%A3%9F%E7%B4%80%E9%8C%84%E8%A1%A8.pdf)
 
 ## Diabetes
